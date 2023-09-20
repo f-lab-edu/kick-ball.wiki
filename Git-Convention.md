@@ -13,3 +13,11 @@
 ### Git Flow
 
 ![image](https://github.com/f-lab-edu/kick-ball/assets/80821744/cdf217af-fd0a-48e3-8c37-8add42242fd9)
+
+* master : 제품으로 출시될 수 있는 브랜치
+* develop : 다음 출시 버전을 개발하는 브랜치
+* feature : 기능을 개발하는 브랜치
+* release : 이번 출시 버전을 준비하는 브랜치
+* hotfix : 출시 버전에서 발생한 버그를 수정하는 브랜치
+
+[참고 블로그](https://techblog.woowahan.com/2553/)
